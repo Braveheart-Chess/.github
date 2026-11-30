@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/Braveheart-Chess/.github/compare/v0.1.1...v0.1.2) (2026-11-30)
+
+
+### Documentation
+
+* **repo:** name JWall Engineering LLC as the copyright holder ([#9](https://github.com/Braveheart-Chess/.github/issues/9)) ([d277995](https://github.com/Braveheart-Chess/.github/commit/d2779956003c3a5775195a374387e60f7b0af48a))
+
 ## [0.1.1](https://github.com/Braveheart-Chess/.github/compare/v0.1.0...v0.1.1) (2026-11-22)
 
 
